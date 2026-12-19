@@ -1,7 +1,10 @@
-# Writes the entry text to entry.txt for the grader.
+# Writes the entry text (one excuse sentence, 18 words) to entry.txt.
 import os
 
-ENTRY = 'Sorry, my reminder popped up during another meeting, so I snoozed it and accidentally snoozed this meeting too.'
+ENTRY = (
+    "Sorry, my reminder popped up during another meeting, so I snoozed "
+    "it and accidentally snoozed this meeting too."
+)
 
 
 def main():
